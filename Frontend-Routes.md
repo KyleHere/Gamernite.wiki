@@ -37,7 +37,7 @@ This page displays a specific event and all of it's details. The owner of the ev
 
 This page allows logged-in users to create a new event. Upon creation, the user is redirected to the homepage - post displayed chronologically. 
 
-> - POST /post/new
+> - POST /event/new
 
 ***
 

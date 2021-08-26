@@ -52,3 +52,6 @@ This page will display all of a current user's tickets. The user will be able to
 ### `/bookmarks`
 
 This page will display all of the current user's bookmarked events. From this page the user can navigate to each bookmarked event, or choose to remove the bookmarked event.
+
+> - GET /bookmarks
+> - DELETE /bookmarks

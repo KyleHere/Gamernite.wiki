@@ -19,4 +19,4 @@
 5. Bonus: Adding categories to each event
 * In order to filter events by specific categories
 
-5a. Bonus 2: Adding a search feature to find specific events
+6. Bonus 2: Adding a search feature to find specific events
